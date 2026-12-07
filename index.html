@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Fishing Log</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>My Fishing Log</h1>
+
+    <label>Fishing Location:</label>
+    <input type="text" id="location" placeholder="Enter location">
+
+    <label>Species of Fish:</label>
+    <select id="fish">
+        <option>Largemouth Bass</option>
+        <option>Smallmouth Bass</option>
+        <option>Spotted Bass</option>
+        <option>Striped Bass</option>
+        <option>Rainbow Trout</option>
+        <option>Brown Trout</option>
+        <option>Brook Trout</option>
+        <option>King Salmon</option>
+        <option>Silver Salmon</option>
+        <option>Sockeye Salmon</option>
+        <option>Pink Salmon</option>
+        <option>Crappie</option>
+        <option>Bluegill</option>
+        <option>Catfish</option>
+        <option>Northern Pike</option>
+        <option>Muskie</option>
+        <option>Walleye</option>
+        <option>Yellow Perch</option>
+        <option>Carp</option>
+        <option>Halibut</option>
+        <option>Rockfish</option>
+        <option>Lingcod</option>
+        <option>Other</option>
+    </select>
+
+    <label>Number of Fish Caught:</label>
+    <input type="number" id="number" min="1" placeholder="Enter number">
+
+    <button onclick="addCatch()">Add Catch</button>
+
+    <h2>Previous Catches</h2>
+
+    <div id="catches"></div>
+
+    <h3>Total Fish Caught: <span id="total">0</span></h3>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

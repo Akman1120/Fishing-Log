@@ -1,0 +1,45 @@
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: darkgreen;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, select {
+    padding: 8px;
+    margin-top: 5px;
+    width: 90%;
+}
+
+button {
+    background-color: rgb(0, 2, 100);
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+h2 {
+    border-bottom: 2px solid darkgreen;
+}
+
+#catches {
+    background-color: white;
+    padding: 15px;
+}
+
+h3 {
+    color: darkgreen;
+}
